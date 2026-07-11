@@ -1,0 +1,33 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Raw/original footage and photos — source material for src/assets/web,
+# never committed. Keep it in DestinationIndia-raw-footage/ outside the repo.
+src/assets/*.mp4
+src/assets/*.MP4
+src/assets/*.jpg
+src/assets/*.JPG
+src/assets/*.png
+!src/assets/web/

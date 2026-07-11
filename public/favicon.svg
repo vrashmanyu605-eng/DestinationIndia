@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Destination India — monogram: a golden arch, the doorway to an India few ever see -->
+  <rect width="64" height="64" rx="14" fill="#131110"/>
+  <path d="M32 12c-9 0-15 7.5-15 17v21a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2V30c0-6 2.6-10.5 7-10.5S39 24 39 30v20a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2V29c0-9.5-6-17-15-17z" fill="none" stroke="#c5a47e" stroke-width="2.6"/>
+  <circle cx="32" cy="31" r="3.2" fill="#c5a47e"/>
+</svg>

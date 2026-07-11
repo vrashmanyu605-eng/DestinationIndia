@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(node scripts/optimize-images.mjs)",
+      "Bash(awk '{print $9, $5}')",
+      "Bash(sed -i 's/--br-/--di-/g; s/\\\\.br-/.di-/g' src/index.css src/App.css)",
+      "Bash(sed -i '1,5s/beondReach — Ultra-Luxury Design System/Destination India — Luxury Design System/' src/App.css)",
+      "Bash(echo \"exit:$?\")",
+      "Bash(npm run *)",
+      "Bash(taskkill //F //IM node.exe //FI \"WINDOWTITLE eq vite*\")",
+      "Bash(powershell -Command 'Get-NetTCPConnection -LocalPort 4173 -ErrorAction SilentlyContinue | ForEach-Object { Stop-Process -Id $_.OwningProcess -Force -ErrorAction SilentlyContinue }')",
+      "Bash(npm i *)",
+      "Bash(python -c ' *)",
+      "Bash(powershell -Command 'Get-NetTCPConnection -LocalPort 4174 -ErrorAction SilentlyContinue | ForEach-Object { Stop-Process -Id $_.OwningProcess -Force -ErrorAction SilentlyContinue }')",
+      "Bash(python -)",
+      "Bash(../../node_modules/ffmpeg-static/ffmpeg.exe -v error -ss 2008 -i \"Prj 20130125.mp4\" -frames:v 1 -vf \"yadif,scale=1024:576,setsar=1\" -q:v 3 -y web/festival-of-elephants-poster.jpg)",
+      "Bash(where ffmpeg *)",
+      "Bash(where.exe ffmpeg *)",
+      "Bash(node -e \"console.log\\(require\\('ffmpeg-static'\\)\\)\" --input-type=commonjs)",
+      "Bash(\"C:\\\\Users\\\\vrash\\\\Desktop\\\\beondReach\\\\node_modules\\\\ffmpeg-static\\\\ffmpeg.exe\" -i \"C:\\\\Users\\\\vrash\\\\Desktop\\\\beondReach\\\\src\\\\assets\\\\Belly_Dance.mp4\")",
+      "Bash(\"C:\\\\Users\\\\vrash\\\\Desktop\\\\beondReach\\\\node_modules\\\\ffmpeg-static\\\\ffmpeg.exe\" -i \"C:\\\\Users\\\\vrash\\\\Desktop\\\\beondReach\\\\src\\\\assets\\\\web\\\\hero-elephant-ride.mp4\")",
+      "Bash('C:\\\\Users\\\\vrash\\\\Desktop\\\\beondReach\\\\node_modules\\\\ffmpeg-static\\\\ffmpeg.exe' -i 'C:\\\\Users\\\\vrash\\\\Desktop\\\\beondReach\\\\src\\\\assets\\\\web\\\\hero-dance-stage.mp4')",
+      "Bash('C:\\\\Users\\\\vrash\\\\Desktop\\\\beondReach\\\\node_modules\\\\ffmpeg-static\\\\ffmpeg.exe' -i 'C:\\\\Users\\\\vrash\\\\Desktop\\\\beondReach\\\\src\\\\assets/Drummer Beating.mp4')",
+      "Bash(set -e)",
+      "Bash('C:\\\\Users\\\\vrash\\\\Desktop\\\\beondReach\\\\node_modules\\\\ffmpeg-static\\\\ffmpeg.exe' -y -i 'C:\\\\Users\\\\vrash\\\\Desktop\\\\beondReach\\\\src\\\\assets/Welcome.mp4' -t 10 -vf scale=1600:900:flags=lanczos,setsar=1 -an -c:v libx264 -profile:v high -preset medium -b:v 2800k -maxrate 3200k -bufsize 4000k -pix_fmt yuv420p -movflags +faststart 'C:\\\\Users\\\\vrash\\\\Desktop\\\\beondReach\\\\src\\\\assets\\\\web/hero-welcome.mp4')",
+      "Bash('C:\\\\Users\\\\vrash\\\\Desktop\\\\beondReach\\\\node_modules\\\\ffmpeg-static\\\\ffmpeg.exe' -y -i 'C:\\\\Users\\\\vrash\\\\Desktop\\\\beondReach\\\\src\\\\assets/Drummer Beating.mp4' -vf scale=1600:900:flags=lanczos,setsar=1 -an -c:v libx264 -profile:v high -preset medium -b:v 2800k -maxrate 3200k -bufsize 4000k -pix_fmt yuv420p -movflags +faststart 'C:\\\\Users\\\\vrash\\\\Desktop\\\\beondReach\\\\src\\\\assets\\\\web/hero-drummers.mp4')",
+      "Bash('C:\\\\Users\\\\vrash\\\\Desktop\\\\beondReach\\\\node_modules\\\\ffmpeg-static\\\\ffmpeg.exe' -y -i 'C:\\\\Users\\\\vrash\\\\Desktop\\\\beondReach\\\\src\\\\assets/lighting fire.mp4' -t 10 -vf scale=1600:900:flags=lanczos,setsar=1 -an -c:v libx264 -profile:v high -preset medium -b:v 2800k -maxrate 3200k -bufsize 4000k -pix_fmt yuv420p -movflags +faststart 'C:\\\\Users\\\\vrash\\\\Desktop\\\\beondReach\\\\src\\\\assets\\\\web/hero-lighting-fire.mp4')",
+      "Bash('C:\\\\Users\\\\vrash\\\\Desktop\\\\beondReach\\\\node_modules\\\\ffmpeg-static\\\\ffmpeg.exe' -y -i 'C:\\\\Users\\\\vrash\\\\Desktop\\\\beondReach\\\\src\\\\assets/Belly_Dance.mp4' -t 10 -vf scale=1600:900:flags=lanczos,setsar=1 -an -c:v libx264 -profile:v high -preset medium -b:v 2800k -maxrate 3200k -bufsize 4000k -pix_fmt yuv420p -movflags +faststart 'C:\\\\Users\\\\vrash\\\\Desktop\\\\beondReach\\\\src\\\\assets\\\\web/hero-belly-dance.mp4')",
+      "Bash(timeout 60 npx vite build --mode production)"
+    ]
+  }
+}

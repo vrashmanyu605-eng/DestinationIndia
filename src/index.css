@@ -1,0 +1,133 @@
+/* Fonts are loaded via <link> in index.html to avoid a render-blocking @import. */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* ─── Luxury Brand Palette ─── */
+  --di-deep:       #131110;
+  --di-espresso:       #211a13;
+  --di-espresso-rich:  #241f1a;
+  --di-charcoal:   #111111;
+  --di-ink:        #1e2a2c;
+  --di-gold:       #c5a47e;
+  --di-gold-light: #d4b896;
+  --di-gold-glow:  rgba(197, 164, 126, 0.15);
+  --di-gold-rgb:   197, 164, 126;
+  --di-amber:      #c9a04b;
+  --di-terracotta: #b85c38;
+  --di-red:        #c4553a;
+  --di-stone:       #b3a48e;
+  --di-stone-lt:    rgba(179, 164, 142, 0.05);
+
+  /* ─── Luxury Surfaces ─── */
+  --di-white:   #faf8f5;
+  --di-ivory:   #f5f2ed;
+  --di-cream:   #eee9e0;
+  --di-off:     #f7f4ef;
+  --di-border:  #e2ddd4;
+  --di-muted:   #8a8a80;
+
+  /* ─── Luxury Shadows ─── */
+  --shadow-luxury: 0 4px 40px rgba(0, 0, 0, 0.06), 0 1px 8px rgba(0, 0, 0, 0.03);
+  --shadow-card:   0 8px 48px rgba(0, 0, 0, 0.07), 0 2px 12px rgba(0, 0, 0, 0.04);
+  --shadow-glow:   0 0 40px rgba(197, 164, 126, 0.12), 0 0 80px rgba(197, 164, 126, 0.06);
+  --shadow-deep:   0 20px 60px rgba(0, 0, 0, 0.12), 0 4px 16px rgba(0, 0, 0, 0.06);
+
+  /* ─── Typography ─── */
+  --font-display: 'Cormorant Garamond', 'Didot', 'Playfair Display', Georgia, serif;
+  --font-sans:    'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono:    'DM Mono', 'Courier New', monospace;
+
+  font-family: var(--font-sans);
+  color: var(--di-ink);
+  background-color: var(--di-white);
+  font-weight: 300;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  background-color: var(--di-white);
+  color: var(--di-ink);
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ─── Golden Text Selection ─── */
+::selection {
+  background: rgba(197, 164, 126, 0.25);
+  color: var(--di-deep);
+}
+::-moz-selection {
+  background: rgba(197, 164, 126, 0.25);
+  color: var(--di-deep);
+}
+
+/* ─── Ultra-Refined Scrollbar ─── */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(197, 164, 126, 0.3);
+  border-radius: 4px;
+  transition: background 0.3s;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(197, 164, 126, 0.55);
+}
+
+/* ─── Smooth scroll ─── */
+html {
+  scroll-behavior: smooth;
+  scrollbar-color: rgba(197, 164, 126, 0.3) transparent;
+  scrollbar-width: thin;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* ─── Subtle Grain Texture Overlay ─── */
+.di-app::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: none;
+  opacity: 0.018;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='1'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 200px 200px;
+}
