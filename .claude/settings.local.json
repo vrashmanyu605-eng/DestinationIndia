@@ -27,7 +27,23 @@
       "Bash('C:\\\\Users\\\\vrash\\\\Desktop\\\\beondReach\\\\node_modules\\\\ffmpeg-static\\\\ffmpeg.exe' -y -i 'C:\\\\Users\\\\vrash\\\\Desktop\\\\beondReach\\\\src\\\\assets/Drummer Beating.mp4' -vf scale=1600:900:flags=lanczos,setsar=1 -an -c:v libx264 -profile:v high -preset medium -b:v 2800k -maxrate 3200k -bufsize 4000k -pix_fmt yuv420p -movflags +faststart 'C:\\\\Users\\\\vrash\\\\Desktop\\\\beondReach\\\\src\\\\assets\\\\web/hero-drummers.mp4')",
       "Bash('C:\\\\Users\\\\vrash\\\\Desktop\\\\beondReach\\\\node_modules\\\\ffmpeg-static\\\\ffmpeg.exe' -y -i 'C:\\\\Users\\\\vrash\\\\Desktop\\\\beondReach\\\\src\\\\assets/lighting fire.mp4' -t 10 -vf scale=1600:900:flags=lanczos,setsar=1 -an -c:v libx264 -profile:v high -preset medium -b:v 2800k -maxrate 3200k -bufsize 4000k -pix_fmt yuv420p -movflags +faststart 'C:\\\\Users\\\\vrash\\\\Desktop\\\\beondReach\\\\src\\\\assets\\\\web/hero-lighting-fire.mp4')",
       "Bash('C:\\\\Users\\\\vrash\\\\Desktop\\\\beondReach\\\\node_modules\\\\ffmpeg-static\\\\ffmpeg.exe' -y -i 'C:\\\\Users\\\\vrash\\\\Desktop\\\\beondReach\\\\src\\\\assets/Belly_Dance.mp4' -t 10 -vf scale=1600:900:flags=lanczos,setsar=1 -an -c:v libx264 -profile:v high -preset medium -b:v 2800k -maxrate 3200k -bufsize 4000k -pix_fmt yuv420p -movflags +faststart 'C:\\\\Users\\\\vrash\\\\Desktop\\\\beondReach\\\\src\\\\assets\\\\web/hero-belly-dance.mp4')",
-      "Bash(timeout 60 npx vite build --mode production)"
+      "Bash(timeout 60 npx vite build --mode production)",
+      "Bash(git lfs *)",
+      "Bash(sort -k5 -n -r)",
+      "Bash(git ls-remote *)",
+      "Bash(git fetch *)",
+      "Bash(mkdir -p \"C:\\\\Users\\\\vrash\\\\Desktop\\\\DestinationIndia-raw-footage\")",
+      "Read(//c/Users/vrash/Desktop/**)",
+      "Bash(winget install *)",
+      "Bash(git add *)",
+      "Read(//tmp/**)",
+      "Skill(run)",
+      "Bash(cp \"src/assets/gallery/me3.jpeg\" \"src/assets/web/laxman-ladakh-pass.jpg\")",
+      "Bash(cp \"src/assets/gallery/me2.jpeg\" \"src/assets/web/laxman-with-guests-ladakh.jpg\")",
+      "Bash(cp \"src/assets/gallery/me0.jpeg\" \"src/assets/web/laxman-worlds-end.jpg\")",
+      "Bash(npx tsc *)",
+      "Bash(git stash *)",
+      "Bash(git status *)"
     ]
   }
 }

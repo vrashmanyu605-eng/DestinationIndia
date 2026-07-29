@@ -1,12 +1,10 @@
 import { useEffect, useRef } from 'react'
-import heroPalace from '../assets/web/hero-palace-lake.jpg'
-import villageMother from '../assets/web/village-mother.jpg'
-import folkDancers from '../assets/web/folk-dancers.jpg'
-import verandaReading from '../assets/web/veranda-reading.jpg'
-import morningFire from '../assets/web/morning-fire.jpg'
-import palaceForest from '../assets/web/palace-through-forest.jpg'
+import heroPalace from '../assets/web/kashmir-lake-view.jpg'
+import folkDancers from '../assets/web/masked-festival-dancer.jpg'
+import morningFire from '../assets/web/cooking-class-kitchen.jpg'
 import hostsRoom from '../assets/web/hosts-painted-room.jpg'
-import villageElder from '../assets/web/village-elder.jpg'
+import eveningToast from '../assets/web/evening-toast.jpg'
+import mistyCliff from '../assets/web/kali-festival-portrait.jpg'
 import danceEvening from '../assets/web/dance-evening.mp4'
 import danceStage from '../assets/web/dance-stage.mp4'
 import policeStation from '../assets/web/police-station.mp4'
@@ -55,8 +53,8 @@ export default function Gallery() {
   const tiles: Tile[] = [
     {
       src: heroPalace,
-      alt: 'A heritage palace at golden hour reflected in still water',
-      caption: 'The hour the palaces turn to gold',
+      alt: 'A wooden shikara crossing a still Himalayan lake at golden hour',
+      caption: 'Stillness on a mountain lake',
       span: 'md:col-span-2 md:row-span-2',
     },
     {
@@ -67,18 +65,6 @@ export default function Gallery() {
       video: true,
     },
     {
-      src: villageMother,
-      alt: 'A mother and child at their village home in rural India',
-      caption: 'Met on a village morning',
-      span: '',
-    },
-    {
-      src: verandaReading,
-      alt: 'A guest reading on a sunlit palace veranda',
-      caption: 'Afternoons, unscheduled',
-      span: '',
-    },
-    {
       src: policeStation,
       alt: 'Film: a guest playing with a vintage telephone on a heritage film set',
       caption: 'Mischief on a film set — film',
@@ -86,15 +72,9 @@ export default function Gallery() {
       video: true,
     },
     {
-      src: palaceForest,
-      alt: 'A white palace appearing through forest trees',
-      caption: 'Some places you must be shown',
-      span: 'md:col-span-2',
-    },
-    {
       src: morningFire,
-      alt: 'A woman beside her morning cooking fire, woodsmoke in the air',
-      caption: 'Breakfast begins with firewood',
+      alt: 'Guests in chef whites learning to cook Indian recipes in a heritage kitchen',
+      caption: 'A recipe passed down, then passed on',
       span: '',
     },
     {
@@ -106,20 +86,26 @@ export default function Gallery() {
     },
     {
       src: folkDancers,
-      alt: 'Folk dancers in pink and crimson costume before a night performance',
+      alt: 'A masked festival dancer performing before a golden temple',
       caption: 'The night the drums came out',
       span: '',
     },
     {
       src: hostsRoom,
-      alt: 'Hosts and guests together in a hand-painted palace room',
+      alt: 'Guests gathered before a hand-painted mandala wall in rural India',
       caption: 'Guests, becoming friends',
       span: '',
     },
     {
-      src: villageElder,
-      alt: 'A village elder and his family at their turquoise doorway',
-      caption: 'Three generations, one doorstep',
+      src: eveningToast,
+      alt: 'An evening toast between host and guest during a private celebration',
+      caption: 'A toast, once the sun goes down',
+      span: '',
+    },
+    {
+      src: mistyCliff,
+      alt: 'A festival performer painted as Kali, garlanded in marigolds',
+      caption: 'Some moments need no caption',
       span: '',
     },
   ]

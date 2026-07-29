@@ -1,9 +1,10 @@
-import hostsRoom from '../assets/web/hosts-painted-room.jpg'
-import eveningToast from '../assets/web/evening-toast.jpg'
 import homeGathering from '../assets/web/home-gathering.jpg'
 import verandaReading from '../assets/web/veranda-reading.jpg'
-import morningFire from '../assets/web/morning-fire.jpg'
+import duskGathering from '../assets/web/dusk-rooftop-gathering.jpg'
 import villageMother from '../assets/web/village-mother.jpg'
+import cookingDemo from '../assets/web/village-cooking-demo.jpg'
+import laxmanWithGuests from '../assets/web/laxman-with-guests-ladakh.jpg'
+import laxmanLadakhPass from '../assets/web/laxman-ladakh-pass.jpg'
 
 export default function Story() {
   return (
@@ -40,10 +41,10 @@ export default function Story() {
           </div>
           <div className="flex-1 w-full flex flex-col justify-center gap-8 relative">
             <div className="w-[85%] h-[320px] rounded-2xl overflow-hidden shadow-2xl shadow-black/10 group self-start relative z-10">
-              <img src={hostsRoom} alt="Laxman Jhala welcoming guests inside a hand-painted heritage palace room in India" className="w-full h-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-105" loading="lazy" />
+              <img src={laxmanWithGuests} alt="Laxman with guests on a fort overlook above Leh, the Himalayas behind them" className="w-full h-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-105" loading="lazy" />
             </div>
             <div className="w-[75%] h-[260px] rounded-2xl overflow-hidden shadow-xl group self-end -mt-24 relative z-20 border-4 border-[#f5f2ed]">
-              <img src={eveningToast} alt="An evening toast between host and guest during a private celebration in India" className="w-full h-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-105" loading="lazy" />
+              <img src={cookingDemo} alt="Guests learning family recipes alongside local chefs at an open-air cooking demonstration" className="w-full h-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-105" loading="lazy" />
             </div>
             <div className="absolute top-1/2 left-1/2 w-64 h-64 border border-[#c5a47e]/20 rounded-full -translate-x-1/2 -translate-y-1/2 z-0"></div>
           </div>
@@ -68,7 +69,7 @@ export default function Story() {
             </div>
             <div className="grid grid-cols-2 gap-6 w-[90%] self-end -mt-16 relative z-20">
               <div className="h-[220px] rounded-2xl overflow-hidden shadow-xl group border-4 border-[#f5f2ed]">
-                <img src={morningFire} alt="A village kitchen at daybreak, woodsmoke rising from the morning fire" className="w-full h-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-105" loading="lazy" />
+                <img src={duskGathering} alt="An open-air rooftop gathering at dusk, the evening meal taking shape" className="w-full h-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-105" loading="lazy" />
               </div>
               <div className="h-[220px] rounded-2xl overflow-hidden shadow-xl group border-4 border-[#f5f2ed]">
                 <img src={villageMother} alt="A warm encounter with a village family in rural India" className="w-full h-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-105" loading="lazy" />
@@ -124,7 +125,7 @@ export default function Story() {
               <img src={homeGathering} alt="Guests from around the world gathered in an Indian family home for an evening ceremony" className="w-full h-full object-cover scale-110 transition-transform duration-[1200ms] ease-out group-hover:scale-100" loading="lazy" />
             </div>
             <div className="w-[90%] h-[260px] rounded-2xl shadow-2xl self-end transform md:translate-x-4 overflow-hidden group border-4 border-[#1c1815] relative z-20 -mt-16">
-              <img src={hostsRoom} alt="A shared moment between hosts and guests beneath centuries-old palace frescoes" className="w-full h-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-105" loading="lazy" />
+              <img src={laxmanLadakhPass} alt="Laxman Jhala at a Himalayan mountain pass in Ladakh, on his own travels through India" className="w-full h-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-105" loading="lazy" />
             </div>
           </div>
         </div>

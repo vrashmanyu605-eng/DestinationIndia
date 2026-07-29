@@ -1,6 +1,7 @@
 import { Link, useParams, Navigate } from 'react-router-dom'
 import { blogs, getBlog } from '../data/blogs'
 import { useSeo } from '../lib/seo'
+import laxmanPortrait from '../assets/web/laxman-worlds-end.jpg'
 
 export default function BlogPost() {
   const { slug } = useParams()
@@ -96,8 +97,8 @@ export default function BlogPost() {
 
           {/* Author block */}
           <div className="mt-20 pt-10 border-t border-[#c5a47e]/20 flex items-start gap-6">
-            <div className="w-14 h-14 rounded-full bg-[#131110] flex items-center justify-center shrink-0">
-              <span className="font-display text-xl text-[#c5a47e]">LJ</span>
+            <div className="w-14 h-14 rounded-full overflow-hidden shrink-0 ring-1 ring-[#c5a47e]/30">
+              <img src={laxmanPortrait} alt="Laxman Jhala" className="w-full h-full object-cover object-[center_30%]" loading="lazy" />
             </div>
             <div>
               <p className="font-display text-2xl text-[#211a13] italic font-light">Laxman Jhala</p>

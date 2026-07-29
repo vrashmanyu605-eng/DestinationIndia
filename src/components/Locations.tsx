@@ -1,19 +1,20 @@
 import palaceForest from '../assets/web/palace-through-forest.jpg'
 import dhenkanalGate from '../assets/web/dhenkanal-gate.jpg'
 import parikudGate from '../assets/web/parikud-gate.jpg'
-import stonePalace from '../assets/web/stone-palace.jpg'
+import ashramCourtyard from '../assets/web/ashram-courtyard.jpg'
 import heritageVeranda from '../assets/web/heritage-veranda.jpg'
 import villageElder from '../assets/web/village-elder.jpg'
+import ladakhDancers from '../assets/web/ladakh-monastery-dancers.jpg'
 
 export default function Locations() {
   const places = [
     {
-      name: 'A Palace in the Forest',
-      region: 'Eastern India',
+      name: 'The Garden Beyond the Gate',
+      region: 'Kashmir',
       note: 'Reached by a road the maps barely admit',
-      desc: 'White ramparts appearing through the trees — a royal house most travellers will never hear of, let alone be welcomed into.',
+      desc: 'A pavilion glimpsed through willow trees and fields of tulips — a quiet corner most travellers rush past on their way to somewhere louder.',
       image: palaceForest,
-      alt: 'A white hilltop palace glimpsed through forest in eastern India',
+      alt: 'A garden pavilion glimpsed through willow trees and tulip fields in Kashmir',
     },
     {
       name: 'The Painted Gateway',
@@ -32,28 +33,36 @@ export default function Locations() {
       alt: 'The crested entrance gate of the Raja of Parikud near Chilika Lake',
     },
     {
-      name: 'The Stone House',
-      region: 'Eastern India',
-      note: 'Built to outlast its own era',
-      desc: 'Laterite towers, shuttered windows, mango trees at the door — and inside, hosts whose family has kept this house for generations.',
-      image: stonePalace,
-      alt: 'A stately laterite stone palace framed by mango trees',
+      name: 'The Ashram Courtyard',
+      region: 'Rishikesh',
+      note: 'Where chanting begins before dawn',
+      desc: 'A courtyard heavy with incense and memory, where young students in saffron gather to sing verses older than the buildings around them.',
+      image: ashramCourtyard,
+      alt: 'Young students in saffron robes gathered in a heritage ashram courtyard',
     },
     {
-      name: 'The Long Veranda',
-      region: 'Heritage Stays',
-      note: 'Where afternoons go to slow down',
-      desc: 'Cool red floors, deep arches, wind chimes and antique lamps. The kind of corridor you cross the world for, then never want to leave.',
+      name: 'The Monastery Terrace',
+      region: 'Ladakh',
+      note: 'Where the horns call the valley to prayer',
+      desc: 'A stone rooftop above a Himalayan valley, monks sounding the long horns at dusk. Few guidebooks send travellers here; Laxman always does.',
       image: heritageVeranda,
-      alt: 'A shaded heritage veranda with arches, terracotta pots and antique furniture',
+      alt: 'Monks sounding ceremonial horns from a monastery rooftop above a Himalayan valley in Ladakh',
     },
     {
-      name: 'The Blue Doorway',
+      name: 'A Face Along the Road',
       region: 'Village India',
       note: 'Hospitality, undiluted',
-      desc: 'Three generations at one turquoise threshold. No monument in India says more about the country than a family at its own front door.',
+      desc: 'An elder met in passing, turban tied just so. No monument in India says more about the country than a face like this one.',
       image: villageElder,
-      alt: 'A village elder and his family at the turquoise doorway of their home',
+      alt: 'A turbaned village elder, met along the road',
+    },
+    {
+      name: 'The High Frontier',
+      region: 'Ladakh',
+      note: 'Where the road runs out of oxygen',
+      desc: 'Masked dancers before a golden monastery, prayer flags and silence at altitudes few itineraries dare to reach — a different India entirely, and one Laxman knows well.',
+      image: ladakhDancers,
+      alt: 'Masked dancers performing before a golden monastery high in the Ladakh mountains',
     },
   ]
 
