@@ -13,7 +13,7 @@ import Reserve from '../components/Reserve'
 
 export default function Home() {
   useSeo({
-    title: 'Destination India | See India That I Know — Bespoke Luxury Journeys with Laxman Jhala',
+    title: 'Destination India | An engaging way of bringing the unfamiliar world to life — Bespoke Luxury Journeys with Laxman Jhala',
     description:
       'For over forty years, Laxman Jhala has introduced travellers from the United Kingdom and around the world to an India few ever see. Bespoke, private journeys through palaces, villages and living traditions — curated personally, never packaged.',
   })
@@ -37,7 +37,7 @@ export default function Home() {
             </p>
             <h1 className="di-hero__headline">
               <span className="di-hero__headline-line">
-                See India <em className="di-hero__scroll-word--gold">That I Know</em>
+                An engaging way of bringing <em className="di-hero__scroll-word--gold">the unfamiliar world to life</em>
               </span>
             </h1>
             <div className="di-hero__rule" />
@@ -62,7 +62,7 @@ export default function Home() {
                   scrollTo('story')
                 }}
               >
-                Meet Laxman
+                Discover the story ↓
               </a>
             </div>
           </div>

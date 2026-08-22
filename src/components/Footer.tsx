@@ -14,7 +14,7 @@ export default function Footer() {
               Destination <span>India</span>
             </div>
             <p className="di-footer__tagline">
-              See India That I Know. Bespoke private journeys curated
+              An engaging way of bringing the unfamiliar world to life. Bespoke private journeys curated
               personally by Laxman Jhala — forty years of friendships,
               opened to guests from the United Kingdom and around the world.
             </p>

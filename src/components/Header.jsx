@@ -89,7 +89,7 @@ export default function Header() {
           </Link>
         </nav>
         <p className="di-menu__foot">
-          See India That I Know · English · Deutsch · हिन्दी
+          An engaging way of bringing the unfamiliar world to life · English · Deutsch · हिन्दी
         </p>
       </div>
     </>
