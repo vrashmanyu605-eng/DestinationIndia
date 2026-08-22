@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import R1 from '../assets/letters/R1.jpeg'
 import R2 from '../assets/letters/R2.jpeg'
 import R3 from '../assets/letters/R3.jpeg'
@@ -85,6 +85,24 @@ const LETTERS: Letter[] = [
 
 export default function Guestbook() {
   const [selectedLetter, setSelectedLetter] = useState<Letter | null>(null)
+  const [zoomLevel, setZoomLevel] = useState<number>(1)
+
+  // Lock website background scrolling when letter modal is open
+  useEffect(() => {
+    if (selectedLetter) {
+      document.body.style.overflow = 'hidden'
+      setZoomLevel(1)
+    } else {
+      document.body.style.overflow = 'unset'
+    }
+    return () => {
+      document.body.style.overflow = 'unset'
+    }
+  }, [selectedLetter])
+
+  const handleZoomIn = () => setZoomLevel((prev) => Math.min(prev + 0.3, 3))
+  const handleZoomOut = () => setZoomLevel((prev) => Math.max(prev - 0.3, 0.6))
+  const handleResetZoom = () => setZoomLevel(1)
 
   return (
     <section className="di-section bg-[#131110] text-[#faf8f5] overflow-hidden" id="letters">
@@ -111,7 +129,6 @@ export default function Guestbook() {
         {/* Single Line Marquee Track */}
         <div className="relative w-full overflow-hidden marquee-container py-4">
           <div className="animate-marquee flex gap-8">
-            {/* Duplicated list for seamless infinite looping */}
             {[...LETTERS, ...LETTERS].map((letter, idx) => (
               <div
                 key={`${letter.id}-${idx}`}
@@ -133,7 +150,7 @@ export default function Guestbook() {
                   </blockquote>
                 </div>
 
-                {/* Image Container (Without drop shadows) */}
+                {/* Image Container */}
                 <div className="relative h-56 overflow-hidden bg-black/40 border-b border-[#c5a47e]/10">
                   <img
                     src={letter.image}
@@ -164,83 +181,82 @@ export default function Guestbook() {
         </div>
       </div>
 
-      {/* Modal Dialog for Original Letter Detail */}
+      {/* Compact Framed Modal Container */}
       {selectedLetter && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-md p-4 md:p-8"
+          className="fixed inset-0 z-[9999] bg-black/85 backdrop-blur-md flex flex-col items-center justify-start pt-28 md:pt-36 pb-8 px-4 md:px-6 overflow-y-auto"
           onClick={() => setSelectedLetter(null)}
         >
+          {/* Main Modal Card */}
           <div
-            className="relative w-full max-w-4xl max-h-[90vh] bg-[#1a1715] border border-[#c5a47e]/40 rounded-2xl overflow-hidden shadow-none flex flex-col md:flex-row"
+            className="relative w-full max-w-3xl max-h-[75vh] bg-[#181513] border border-[#c5a47e]/40 rounded-2xl overflow-hidden shadow-2xl flex flex-col my-auto"
             onClick={(e) => e.stopPropagation()}
           >
-            {/* Close Button */}
-            <button
-              onClick={() => setSelectedLetter(null)}
-              className="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-black/60 border border-white/20 text-white/80 hover:text-white flex items-center justify-center transition-colors"
-              aria-label="Close"
-            >
-              ✕
-            </button>
-
-            {/* Left: Original Scan Image */}
-            <div className="w-full md:w-1/2 bg-black/60 flex items-center justify-center p-4 overflow-y-auto max-h-[40vh] md:max-h-none border-b md:border-b-0 md:border-r border-[#c5a47e]/20">
-              <img
-                src={selectedLetter.image}
-                alt={selectedLetter.title}
-                className="max-h-full w-auto object-contain rounded border border-white/10 shadow-none"
-              />
-            </div>
-
-            {/* Right: Transcribed Text & Info */}
-            <div className="w-full md:w-1/2 p-6 md:p-8 overflow-y-auto flex flex-col justify-between">
-              <div>
-                <span className="font-mono text-xs tracking-widest uppercase text-[#c5a47e]">
+            {/* Modal Header Bar */}
+            <div className="flex items-center justify-between px-5 py-3.5 border-b border-[#c5a47e]/20 bg-black/50">
+              <div className="flex items-center gap-3">
+                <span className="font-mono text-[10px] text-[#c5a47e] font-semibold uppercase tracking-wider bg-[#c5a47e]/10 border border-[#c5a47e]/30 px-2.5 py-1 rounded-md">
                   {selectedLetter.date}
                 </span>
-                <h3 className="text-2xl font-display text-white mt-1 mb-4">
+                <h3 className="font-display text-base md:text-lg text-white/90 font-medium truncate max-w-[280px] sm:max-w-[400px]">
                   {selectedLetter.title}
                 </h3>
-
-                {/* English Quote */}
-                <div className="mb-6 bg-[#c5a47e]/10 border border-[#c5a47e]/30 rounded-xl p-4">
-                  <span className="block font-mono text-[9px] uppercase tracking-wider text-[#c5a47e] mb-1">
-                    Featured Quote (English)
-                  </span>
-                  <p className="font-display text-lg text-white/90 italic leading-snug">
-                    {selectedLetter.englishQuote}
-                  </p>
-                </div>
-
-                {/* German Quote */}
-                <div className="mb-6 bg-white/[0.02] border border-white/10 rounded-xl p-4">
-                  <span className="block font-mono text-[9px] uppercase tracking-wider text-white/40 mb-1">
-                    Original German Quote
-                  </span>
-                  <p className="font-serif text-sm text-white/70 italic">
-                    {selectedLetter.germanQuote}
-                  </p>
-                </div>
-
-                {/* Full Extracted Text */}
-                <div>
-                  <span className="block font-mono text-[9px] uppercase tracking-wider text-white/40 mb-2">
-                    Extracted Text Snippet
-                  </span>
-                  <pre className="text-xs text-white/60 font-sans whitespace-pre-wrap leading-relaxed max-h-48 overflow-y-auto bg-black/30 p-3 rounded-lg border border-white/5">
-                    {selectedLetter.extractedGerman}
-                  </pre>
-                </div>
               </div>
 
-              <div className="mt-6 pt-4 border-t border-white/10 text-right">
+              {/* Minimalist Controls: +, -, Reset, Close */}
+              <div className="flex items-center gap-1 bg-black/60 border border-white/15 rounded-full p-1">
+                <button
+                  onClick={handleZoomIn}
+                  className="w-7 h-7 rounded-full bg-white/10 hover:bg-[#c5a47e] hover:text-black text-white text-sm font-mono transition-colors flex items-center justify-center"
+                  title="Zoom In (+)"
+                >
+                  +
+                </button>
+                <button
+                  onClick={handleZoomOut}
+                  className="w-7 h-7 rounded-full bg-white/10 hover:bg-[#c5a47e] hover:text-black text-white text-sm font-mono transition-colors flex items-center justify-center"
+                  title="Zoom Out (-)"
+                >
+                  −
+                </button>
+                <button
+                  onClick={handleResetZoom}
+                  className="px-2 h-7 text-[10px] font-mono text-[#c5a47e] hover:bg-white/10 rounded-full transition-colors"
+                  title="Reset Zoom"
+                >
+                  {Math.round(zoomLevel * 100)}%
+                </button>
+                <div className="w-px h-4 bg-white/20 mx-0.5"></div>
                 <button
                   onClick={() => setSelectedLetter(null)}
-                  className="px-6 py-2 rounded-lg bg-[#c5a47e] text-black font-medium text-sm hover:bg-[#b3916b] transition-colors"
+                  className="w-7 h-7 rounded-full bg-red-600/50 hover:bg-red-600 text-white text-xs font-bold transition-colors flex items-center justify-center"
+                  title="Close (✕)"
                 >
-                  Close Document
+                  ✕
                 </button>
               </div>
+            </div>
+
+            {/* Bounded Scrollable Image Viewer */}
+            <div className="flex-1 overflow-auto bg-black/60 p-4 min-h-[200px] max-h-[45vh] flex items-center justify-center">
+              <div className="transition-transform duration-200 ease-out inline-block">
+                <img
+                  src={selectedLetter.image}
+                  alt={selectedLetter.title}
+                  style={{ transform: `scale(${zoomLevel})` }}
+                  className="max-h-[40vh] w-auto object-contain rounded-lg border border-white/10 shadow-lg origin-center"
+                />
+              </div>
+            </div>
+
+            {/* Bottom Quote & Translation Drawer */}
+            <div className="p-4 bg-[#141211] border-t border-[#c5a47e]/15">
+              <p className="font-display text-base md:text-lg text-white/95 italic leading-snug mb-1.5">
+                {selectedLetter.englishQuote}
+              </p>
+              <p className="text-xs text-white/50 italic font-serif truncate">
+                {selectedLetter.germanQuote}
+              </p>
             </div>
           </div>
         </div>
